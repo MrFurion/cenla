@@ -1,0 +1,25 @@
+spring:
+  #Profile
+  profiles:
+    active: dev, prod
+
+  #liquibase
+  liquibase:
+    changelog: db/changelog/db.changelog-master.yaml
+
+
+  # Hibernate Settings
+  jpa:
+    hibernate:
+      dialect: org.hibernate.dialect.PostgreSQLDialect
+
+server:
+  port: 8081
+
+logging:
+    level:
+      org.springframework.security: DEBUG
+
+yandex:
+  speller:
+    api-url: https://speller.yandex.net/services/spellservice.json/checkTexts

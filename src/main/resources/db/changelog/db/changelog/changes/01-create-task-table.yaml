@@ -1,0 +1,38 @@
+databaseChangeLog:
+  - changeSet:
+      id: 1
+      author: MrFurion
+      changes:
+        - createTable:
+            tableName: tasks
+            columns:
+              - column:
+                  name: id
+                  type: uuid
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+
+              - column:
+                  name: original_text
+                  type: text
+                  constraints:
+                    nullable: true
+
+              - column:
+                  name: corrected_text
+                  type: text
+                  constraints:
+                    nullable: true
+
+              - column:
+                  name: status
+                  type: varchar(50)
+                  constraints:
+                    nullable: false
+
+              - column:
+                  name: language
+                  type: varchar(10)
+                  constraints:
+                    nullable: false
